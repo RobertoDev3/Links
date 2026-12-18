@@ -1,16 +1,26 @@
+# Links
 
-# Links - Dark and Light Mode
-O projeto foi realizado com base no curso da [Rocketseat](https://app.rocketseat.com.br), com o intuito de produzir uma pagina de links onde existe a função dark e light mode.
+[![Layout da página de links](assets/layout.jpg)](https://robertodev3.github.io/Links)
 
-## Layout
+[![Ver o site no ar](https://img.shields.io/badge/ver_o_site_no_ar-robertodev3.github.io-222222?style=for-the-badge&logo=github&logoColor=white)](https://robertodev3.github.io/Links)
 
-<img src="assets/layout.jpg" />
+Página de links no estilo "link na bio", feita acompanhando um curso da [Rocketseat](https://www.rocketseat.com.br) em 2023. Foi um dos meus primeiros projetos com HTML, CSS e JavaScript.
 
-## Funcionalidades
-- Temas dark e light
-- Multiplataforma
+## O que faz
 
-## *Tecnologias*
-> Html / Css / JavaScript
+- **Tema claro e escuro.** Um botão alterna entre os dois temas, cada um com seu fundo.
+- **Responsivo.** O conteúdo ocupa a largura toda no celular e fica centralizado, com no máximo 588 px, no desktop.
 
-[⭐ Acesse a pagina clicando aqui ⭐](https://robertodev3.github.io/Links)
+Os links da lista vieram do curso e a maioria não aponta para lugar nenhum; só os do GitHub levam ao meu perfil.
+
+## Rodando localmente
+
+Clone o repositório e abra o `index.html` no navegador.
+
+```bash
+git clone https://github.com/RobertoDev3/Links.git
+```
+
+---
+
+Feito por [Roberto](https://github.com/RobertoDev3).
